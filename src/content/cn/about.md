@@ -14,4 +14,4 @@ Super Mario Worker Project 发起于 2015 年 7 月，对原版 Mario Worker 1.1
 
 ### 品牌视频
 
-<iframe style="width: 100%;" src="//player.bilibili.com/player.html?isOutside=true&aid=714042165&bvid=BV1BX4y1N7KK&cid=465844023&p=1&autoplay=0" scrolling="no" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe style="width: 100%;" src="//player.bilibili.com/player.html?isOutside=true&aid=117779747379632&bvid=BV1sYC1z8E3N&cid=44427903450&p=1&autoplay=0" scrolling="no" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
